@@ -1,3 +1,4 @@
 Welcome to the dotliquid wiki!
 
-* [[Getting started]]
+* [[DotLiquid for Designers]]
+* [[DotLiquid for Developers]]
