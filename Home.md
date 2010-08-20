@@ -1,4 +1,6 @@
 Welcome to the dotliquid wiki!
 
-* [[DotLiquid for Designers]]
+* [[Getting DotLiquid to work in ASP.NET]]
 * [[DotLiquid for Developers]]
+* [[DotLiquid for Designers]]
+* [[DotLiquid Drops]]
