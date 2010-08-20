@@ -8,7 +8,10 @@ If you execute the following code, it might not produce the result you expect.
 	}
 
 	Template template = Template.Parse("{{ user.name }}");
-	string result = template.Render(Hash.FromAnonymousObject(new { user = new User { Name = "Tim" } }));
+	string result = template.Render(Hash.FromAnonymousObject(new
+	{
+		user = new User { Name = "Tim" }
+	}));
 
 You could reasonably expect the output to be ` Tim `. However, it will actually be a blank string. The explanation follows.
 
@@ -54,7 +57,14 @@ However, if you want more control over exactly what is exposed to templates, you
 	}
 
 	Template template = Template.Parse("Name: {{ user.name }}; Email: {{ user.email }};");
-	string result = template.Render(Hash.FromAnonymousObject(new { user = new UserDrop(new User { Name = "Tim", Email = "me@mydomain.com }) }));
+	string result = template.Render(Hash.FromAnonymousObject(new
+	{
+		user = new UserDrop(new User
+		{
+			Name = "Tim",
+			Email = "me@mydomain.com
+		})
+	}));
 
 The result is `Name: Tim; Email: `, so the attempt to call the email property was ignored, since this is not exposed by `UserDrop`.
 
