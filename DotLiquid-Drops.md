@@ -62,7 +62,7 @@ However, if you want more control over exactly what is exposed to templates, you
 		user = new UserDrop(new User
 		{
 			Name = "Tim",
-			Email = "me@mydomain.com
+			Email = "me@mydomain.com"
 		})
 	}));
 
