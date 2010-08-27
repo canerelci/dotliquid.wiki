@@ -81,7 +81,7 @@ To create a new tag, simply inherit from `DotLiquid.Tag` and register your tag w
 All tag blocks are parsed by DotLiquid. To create a new block,
 you just have to inherit from `DotLiquid.Block` and register your block with `DotLiquid.Template`.
 
-	public class Random : DotLiquid.Tag
+	public class Random : DotLiquid.Block
 	{
 		private int _max;
 
