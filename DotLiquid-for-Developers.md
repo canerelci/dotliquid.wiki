@@ -4,7 +4,7 @@ Getting started with DotLiquid is very easy. A DotLiquid template is rendered in
 For an overview of the DotLiquid syntax, please read [[DotLiquid for Designers]]. 
 
 	Template template = Template.Parse("hi {{name}}");  // Parses and compiles the template
-	template.Render(Hash.FromAnonymousObject(new { name = "tobi" }); // Renders the output => "hi tobi"
+	template.Render(Hash.FromAnonymousObject(new { name = "tobi" })); // Renders the output => "hi tobi"
 
 The `Parse` step creates a fully compiled template which can be re-used.
 You can store it in memory or in a cache for faster rendering later. 
