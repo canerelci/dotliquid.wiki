@@ -15,7 +15,7 @@ DotLiquid does not know about your C# (or VB.NET) local or instance variables.
 ## Extending DotLiquid
 
 Extending DotLiquid is very easy. If you do create useful filters or tags, please consider
-creating a "pull request" to this repository (formosaktek/dotliquid).
+creating a "pull request" to this repository (formosatek/dotliquid).
 
 ### Create your own filters
 
