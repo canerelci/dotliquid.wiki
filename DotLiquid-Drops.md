@@ -68,6 +68,11 @@ However, if you want more control over exactly what is exposed to templates, you
 
 The result is `Name: Tim; Email: `, so the attempt to call the email property was ignored, since this is not exposed by `UserDrop`.
 
+## Tips
+ * If your Drop object contains CamelCased properties, they will contain underscores when exposed in your template.  For example, `ProductId` on your drop becomes `product_id` in your template.
+
+ * Exceptions thrown by your Drop objects will result in the general message `Liquid error: Exception has been thrown by the target of an invocation.`.  You can make DotLiquid throw the original exception by using the `Render` overloads that take a `RenderParameters` instance and setting `RethrowErrors = true`.
+
 ## Taking it further
 
 Drops are quite flexible. You can also use them to provide a "catch-all" method:
