@@ -21,19 +21,7 @@ DotLiquid, by default, only accepts a limited number of types as parameters to t
 
 If it supported arbitrary types, then it could result in properties or methods being unintentionally exposed to template authors. To prevent this, DotLiquid uses `Drop` objects. `Drop`s use an opt-in approach to exposing object data.
 
-The `Drop` class is just one implementation of `ILiquidizable`, and the simplest way to expose your objects to DotLiquid templates is to implement `ILiquidizable` directly:
-
-	public class User : ILiquidizable
-	{
-		public string Name { get; set; }
-
-		object ILiquidizable.ToLiquid()
-		{
-			return this;
-		}
-	}
-
-However, if you want more control over exactly what is exposed to templates, you can derive your own `Drop` class, and pass that to `Template.Render` instead of the original `User` object:
+You can derive your own `Drop` class, and pass that to `Template.Render` instead of the original `User` object:
 
 	public class User
 	{
