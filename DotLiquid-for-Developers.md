@@ -65,9 +65,9 @@ To create a new tag, simply inherit from `DotLiquid.Tag` and register your tag w
 			_max = Convert.ToInt32(markup);
 		}
 		
-		public override void Render(Context context, StringBuilder result)
+		public override void Render(Context context, StreamWriter result)
 		{
-			result.Append(new Random().Next(_max).ToString());
+			result.Write(new Random().Next(_max).ToString());
 		}
 	}
 
@@ -91,7 +91,7 @@ you just have to inherit from `DotLiquid.Block` and register your block with `Do
 			_max = Convert.ToInt32(markup);
 		}
 		
-		public override void Render(Context context, StringBuilder result)
+		public override void Render(Context context, StreamWriter result)
 		{
 			if (new Random().Next(_max)) == 0)
 				base.Render(context, result);
