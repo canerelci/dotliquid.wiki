@@ -2,4 +2,4 @@ Please refer to the original [Liquid for designers](http://github.com/tobi/liqui
 
 <http://github.com/tobi/liquid/wiki/Liquid-for-Designers>
 
-- this link is broken -
+- this link is broken 
