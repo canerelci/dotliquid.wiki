@@ -20,3 +20,9 @@ will result in the following output, without extra line breaks:
       <li>Documentation</li>
       <li>Code comments</li>
     </ul>
+
+## Date format strings
+
+DotLiquid supports both Ruby and .NET date format strings (but not both at the same time). By default, it will use .NET date format strings. This can be changed by setting a configuration property:
+
+    Liquid.UseRubyDateFormat = true;
