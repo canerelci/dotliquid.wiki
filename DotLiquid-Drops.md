@@ -56,6 +56,10 @@ You can derive your own `Drop` class, and pass that to `Template.Render` instead
 
 The result is `Name: Tim; Email: `, so the attempt to call the email property was ignored, since this is not exposed by `UserDrop`.
 
+## POCO classes
+
+As of v1.7.0, DotLiquid provides an API to register specific types as "safe", which means you can use types that don't inherit from `Drop`. Read more on the [DotLiquid for Developers page](DotLiquid-for-Developers).
+
 ## Tips
  * By default, DotLiquid uses a Ruby naming convention for `Drop` properties. So if your `Drop` object contains CamelCased properties, they will contain underscores when exposed in your template. For example, `ProductId` on your drop becomes `product_id` in your template. If you want to change this behaviour, you can set `Template.NamingConvention` to `new NamingConventions.CSharpNamingConvention()`.
 
