@@ -12,6 +12,16 @@ You can store it in memory or in a cache for faster rendering later.
 All parameters you want to use in your DotLiquid templates have to be passed as parameters to the `Render` method.
 DotLiquid does not know about your C# (or VB.NET) local or instance variables. 
 
+### Rules for template rendering parameters
+
+Objects that you pass to `Template.Render` must satisfy one of the following conditions:
+
+* Type is an integral type (int, string, decimal, etc.) or anonymous type
+* Class inherits from `Drop` ([more info](DotLiquid-Drops))
+* Class implements `ILiquidizable`
+* Class is decorated with `[LiquidType]` attribute
+* Type is registered with `Template.RegisterSafeType`
+
 ## Extending DotLiquid
 
 Extending DotLiquid is very easy. If you do create useful filters or tags, please consider
