@@ -19,8 +19,9 @@ Objects that you pass to `Template.Render` must satisfy one of the following con
 * Type is an integral type (int, string, decimal, etc.) or anonymous type
 * Class inherits from `Drop` ([more info](DotLiquid-Drops))
 * Class implements `ILiquidizable`
-* Class is decorated with `[LiquidType]` attribute
-* Type is registered with `Template.RegisterSafeType`
+* Class is decorated with `[LiquidType]` attribute. Note that you must specify the allowed member names. For example: `[LiquidType("AllowedMember1", "AllowedMember2")]`.
+* Type is registered with `Template.RegisterSafeType(Type type, string[] allowedMembers)`
+* Type is registered with `Template.RegisterSafeType(Type type, Func<object, object> func)`
 
 ## Extending DotLiquid
 
