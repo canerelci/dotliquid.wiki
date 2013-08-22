@@ -76,7 +76,7 @@ To create a new tag, simply inherit from `DotLiquid.Tag` and register your tag w
 			_max = Convert.ToInt32(markup);
 		}
 		
-		public override void Render(Context context, StreamWriter result)
+		public override void Render(Context context, TextWriter result)
 		{
 			result.Write(new Random().Next(_max).ToString());
 		}
