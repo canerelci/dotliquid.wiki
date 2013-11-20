@@ -62,6 +62,13 @@ Once the filter is globally registered, you can simply use it:
 	Template template = Template.Parse(" {{ '*hi*' | textilize }} ");
 	template.Render(); // => "<b>hi</b>" 
 
+A filter can access the current context if you add a Context object as the first argument to your filter method.  DotLiquid will automatically pass the current context to your filter:
+
+	public static String MyFilter(Context context, String input)
+	{
+		//...
+	}
+
 ### Create your own tags
 
 To create a new tag, simply inherit from `DotLiquid.Tag` and register your tag with `DotLiquid.Template`.
