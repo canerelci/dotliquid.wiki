@@ -26,3 +26,7 @@ will result in the following output, without extra line breaks:
 When using the `date` filter, DotLiquid supports both Ruby and .NET date format strings (but not both at the same time). By default, it will use .NET date format strings. This can be changed by setting a configuration property:
 
     Liquid.UseRubyDateFormat = true;
+
+## Filter and Output Casing
+
+Liquid by default uses Ruby casing for output fields and filters such as `{{ some_field | escape }}`.  DotLiquid uses this same convention by default, but can also be changed to use C# naming convention, in which case output fields and filters would be referenced like so `{{ SomeField | Escape }}`
