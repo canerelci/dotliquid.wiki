@@ -1,4 +1,4 @@
-DotLiquid is intended to be as compatible as possible with the original Liquid syntax. With this in mind, we don't maintain our own template syntax documentation page; we refer you to the original [Liquid for designers](http://github.com/Shopify/liquid/wiki/Liquid-for-Designers) page on the Liquid GitHub page:
+DotLiquid is intended to be as compatible as possible with the original Liquid syntax. With this in mind, we don't maintain our own template syntax documentation page; we refer you to the original [Liquid for designers](http://github.com/Shopify/liquid/wiki/Liquid-for-Designers) Liquid GitHub page, **but strongly recommend you review the notes below before proceeding**:
 
 <http://github.com/Shopify/liquid/wiki/Liquid-for-Designers>
 
@@ -26,6 +26,11 @@ will result in the following output, without extra line breaks:
 When using the `date` filter, DotLiquid supports both Ruby and .NET date format strings (but not both at the same time). By default, it will use .NET date format strings. This can be changed by setting a configuration property:
 
     Liquid.UseRubyDateFormat = true;
+
+.NET Format strings can be found here:
+<http://msdn.microsoft.com/en-us/library/8kb3ddd4(v=vs.110).aspx>
+
+Using a .NET date format string within a template: `{{ SomeDateField | date:"MMMM dd, yyyy" }}`
 
 ## Filter and Output Casing
 
