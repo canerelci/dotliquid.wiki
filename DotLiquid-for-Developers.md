@@ -111,7 +111,7 @@ you just have to inherit from `DotLiquid.Block` and register your block with `Do
 		
 		public override void Render(Context context, StreamWriter result)
 		{
-			if (new Random().Next(_max)) == 0)
+			if (new System.Random().Next(_max) == 0)
 				base.Render(context, result);
 		}
 	}
