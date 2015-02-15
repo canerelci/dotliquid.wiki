@@ -1,4 +1,4 @@
-#Welcome to the dotliquid wiki!#
+#Changelog#
 
 Here I go fixing, tuning and extending dotliquid in the way of my needs. So, I'll try to share what's the difference and sometimes the reason behind it. Hope it helps...
 
