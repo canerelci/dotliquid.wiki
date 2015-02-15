@@ -8,6 +8,9 @@ In this version, a filter like `replace '+', ' '` just returns all plus signs re
 
 In original source, the above filter causes an exception, because the first parameter, search string, is expected to be a regular expression. But, when I need to use single character symbol or punctuation, it causes some trouble. At least, I don't like those functions throw exceptions instead of doing something. 
 
+###date###
+Date accepts `'now'` and `'nowutc'` as input, and returns `DateTime.Now` or `DateTime.UtcNow`.
+
 ##Ruby Naming Convention##
 Previously, 'ImageUrl' was '**ı**mage_url', not '**i**mage_url'. 
 
