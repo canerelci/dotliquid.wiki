@@ -12,6 +12,6 @@ In original source, the above filter causes an exception, because the first para
 Date accepts `'now'` and `'nowutc'` as input, and returns `DateTime.Now` or `DateTime.UtcNow`.
 
 ##Ruby Naming Convention##
-Previously, 'ImageUrl' was '**ı**mage_url', not '**i**mage_url'. 
+Previously, a filter like `'ImageUrl'` was converted to `'ımage_url'`, not `'image_url'`. 
 
 In some languages, like in Turkish, some common latin letters have different lower or upper cases than the common one. The problem I had with the 'I' letter, which becomes 'ı' instead of 'i'. So, I had to make the function ToLowerInvariant, to make filters more accessible. 
